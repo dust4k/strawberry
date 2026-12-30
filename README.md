@@ -29,6 +29,6 @@ Browse by area and bar or tap the magnifying glass to search all names. Open a c
 
 Serve this directory over localhost or HTTPS. Run `node --test` on Node.js 24 to check the data model and backup format. For a browser smoke test, use fictional records, reload offline, edit a record and restore a backup into a separate browser profile.
 
-GitHub Pages publishes the root of `main`. When changing app files, bump the cache version in `sw.js` and update its file list as needed. Close all open copies and reopen online to pick up an installed update.
+The [Pages workflow](.github/workflows/pages.yml) publishes the static app files on pushes to `main`. You can also run it manually on another standard GitHub runner. When changing app files, bump the cache version in `sw.js` and update its file list as needed. Close all open copies and reopen online to pick up an installed update.
 
 The bundled Nunito font is distributed under the [SIL Open Font License](assets/fonts/OFL.txt). Province names follow the [Thailand Ministry of Tourism and Sports directory](https://www.thailandtourismdirectory.go.th/en/accommodations).
