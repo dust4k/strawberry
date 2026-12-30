@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 256 256">
+  <defs>
+    <radialGradient id="flesh" cx=".31" cy=".18" r=".86">
+      <stop stop-color="#ff9984"/><stop offset=".27" stop-color="#ff5b57"/>
+      <stop offset=".61" stop-color="#fa2946"/><stop offset=".9" stop-color="#d71040"/><stop offset="1" stop-color="#ac123d"/>
+    </radialGradient>
+    <linearGradient id="edge" x2=".3" y2="1">
+      <stop stop-color="#ffb4a0"/><stop offset="1" stop-color="#ff2452"/>
+    </linearGradient>
+    <linearGradient id="leaf" x2=".27" y2="1">
+      <stop stop-color="#d6f893"/><stop offset=".43" stop-color="#88db73"/><stop offset="1" stop-color="#2baf67"/>
+    </linearGradient>
+    <linearGradient id="green" x2=".75" y2="1">
+      <stop stop-color="#80d974"/><stop offset="1" stop-color="#0c814e"/>
+    </linearGradient>
+    <linearGradient id="seed" x2=".15" y2="1">
+      <stop stop-color="#fffbe0"/><stop offset="1" stop-color="#ffc369"/>
+    </linearGradient>
+    <g id="pip">
+      <ellipse rx="5.8" ry="8.6" fill="#ff9d82" opacity=".55" cy="1.8"/>
+      <ellipse rx="5.8" ry="8.8" fill="#a10836" opacity=".49"/>
+      <path fill="url(#seed)" d="M0-6C5-6 5-1 2 4Q0 8-2 4C-5-1-5-6 0-6"/>
+    </g>
+  </defs>
+  <g transform="rotate(13 128 134)">
+    <path fill="url(#flesh)" stroke="url(#edge)" stroke-width="2" d="M127 64C62 43 17 79 34 139C47 185 95 236 126 239C157 241 207 187 222 135C238 78 190 44 127 64Z"/>
+    <path fill="#930736" opacity=".23" d="M40 149Q97 253 153 213Q203 178 222 110C230 154 166 238 127 238C96 238 52 186 40 149"/>
+    <path fill="#fff" opacity=".49" d="M46 119C43 101 52 87 66 84C76 82 74 91 66 96C56 102 54 108 51 118Q48 124 46 119"/>
+    <ellipse fill="#ffdfc7" opacity=".65" cx="49" cy="130" rx="3.2" ry="4.6"/>
+    <use xlink:href="#pip" transform="translate(67 124) rotate(-15)"/>
+    <use xlink:href="#pip" transform="translate(103 114) rotate(-9)"/>
+    <use xlink:href="#pip" transform="translate(146 113) rotate(6)"/>
+    <use xlink:href="#pip" transform="translate(184 118) rotate(14)"/>
+    <use xlink:href="#pip" transform="translate(208 101) rotate(5) scale(.75)"/>
+    <use xlink:href="#pip" transform="translate(64 155) rotate(-22) scale(.8)"/>
+    <use xlink:href="#pip" transform="translate(91 148) rotate(-15)"/>
+    <use xlink:href="#pip" transform="translate(126 144)"/>
+    <use xlink:href="#pip" transform="translate(163 147) rotate(12)"/>
+    <use xlink:href="#pip" transform="translate(194 150) rotate(23) scale(.88)"/>
+    <use xlink:href="#pip" transform="translate(88 184) rotate(-22) scale(.8)"/>
+    <use xlink:href="#pip" transform="translate(111 176) rotate(-11) scale(.92)"/>
+    <use xlink:href="#pip" transform="translate(145 176) rotate(10) scale(.92)"/>
+    <use xlink:href="#pip" transform="translate(170 184) rotate(24) scale(.8)"/>
+    <use xlink:href="#pip" transform="translate(128 204) scale(.84)"/>
+    <path d="M64 75Q110 53 128 68Q168 51 196 76Q181 90 149 82Q142 101 121 105Q115 92 118 80Q89 100 64 75" fill="#950736" opacity=".38"/>
+    <path d="M120 63Q124 16 149 10Q162 10 159 24Q138 30 133 63" fill="url(#green)"/>
+    <path d="M127 60Q117 24 71 25Q77 62 127 65Q164 62 184 27Q145 25 127 60" fill="url(#green)"/>
+    <path d="M126 59Q105 45 75 28Q83 53 126 59M132 58L181 30Q164 31 132 58" fill="#b4e97a" opacity=".68"/>
+    <path d="M127 57Q168 32 204 63Q185 79 147 72Q145 88 121 102Q110 90 113 72Q82 92 46 75Q69 39 127 57" fill="url(#green)"/>
+    <path d="M126 55Q171 29 205 61Q174 78 139 64Q143 80 120 98Q111 81 119 64Q79 88 46 73Q75 36 126 55" fill="url(#leaf)"/>
+    <path d="M54 70Q75 47 115 56Q84 54 54 70M137 54Q168 33 197 58Q169 45 137 54" fill="#e2fea3" opacity=".9"/>
+    <path d="M119 60Q89 59 62 72Q90 70 119 60M133 59Q161 55 185 64Q157 63 133 59M126 61Q122 69 121 91Q129 77 126 61" fill="#168d56" opacity=".64"/>
+  </g>
+</svg>
