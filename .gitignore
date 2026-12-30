@@ -1,0 +1,14 @@
+.local/
+node_modules/
+.env*
+.DS_Store
+Thumbs.db
+*.log
+backups/
+exports/
+*.strawberry
+*.key
+strawberry-backup-*
+strawberry-key-*
+*.sqlite*
+*.db
